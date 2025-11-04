@@ -1,0 +1,16 @@
+fastapi==0.112.2
+uvicorn==0.30.6
+pydantic==2.9.2
+numpy==1.26.4
+torch
+torchvision
+ultralytics==8.3.23
+opencv-python==4.10.0.84
+kagglehub==0.2.5
+scipy==1.11.4
+matplotlib==3.8.4
+scikit-image==0.22.0
+tqdm==4.66.5
+python-multipart==0.0.9
+
+
